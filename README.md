@@ -1,73 +1,101 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d4f2e,40:1a6b3c,80:2e9e5e,100:0d4f2e&height=220&section=header&text=SRM%20ECO%20TECH&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Pioneering%20Sustainable%20Innovation%20through%20Technology&descAlignY=62&descSize=17&descColor=b7f5d1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:071a10,30:0a3d24,70:1a6b3c,100:2ecc71&height=240&section=header&text=SRM%20ECO%20TECH&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=Pioneering%20Sustainable%20Innovation%20through%20Technology&descAlignY=65&descSize=16&descColor=a8f0c6&stroke=2ecc71&strokeWidth=2" />
 
 <br/>
 
-<!-- Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2E9E5E&center=true&vCenter=true&width=750&lines=AI-Driven+Software+Excellence;neXgen+Product+Suite+%F0%9F%9A%80;EPR+Compliance+%26+Registration;Business+Process+Automation;Cloud+Infrastructure+%26+DevOps;Sustainable+Solutions+for+a+Greener+Tomorrow+%F0%9F%8C%BF)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=24&pause=1400&color=2ECC71&center=true&vCenter=true&width=780&lines=🚀+neXgen+Product+Suite+—+AI-First+Software;♻️+End-to-End+EPR+Compliance+%26+Registration;🤖+AI+%26+Machine+Learning+Solutions;☁️+Cloud+Infrastructure+%26+DevOps;🌿+Sustainable+Solutions+for+a+Greener+Tomorrow)](https://git.io/typing-svg)
 
 <br/>
 
-<!-- Core Badges -->
-[![Website](https://img.shields.io/badge/🌐_Website-srmecotech.com-2e9e5e?style=for-the-badge)](https://www.srmecotech.com)
-[![Test Portal](https://img.shields.io/badge/🧪_Dev_Portal-test.srmecotech.com-1a6b3c?style=for-the-badge)](https://test.srmecotech.com)
-[![Email](https://img.shields.io/badge/📧_Email-info@srmecotech.com-2e9e5e?style=for-the-badge)](mailto:info@srmecotech.com)
-[![Schedule](https://img.shields.io/badge/📅_Schedule_a_Call-Free_Consultation-0d4f2e?style=for-the-badge)](https://test.srmecotech.com/schedule.html)
+<a href="https://www.srmecotech.com"><img src="https://img.shields.io/badge/🌐%20Website-srmecotech.com-2ecc71?style=for-the-badge&labelColor=071a10" /></a>
+<a href="https://test.srmecotech.com"><img src="https://img.shields.io/badge/🧪%20Dev%20Portal-test.srmecotech.com-1a6b3c?style=for-the-badge&labelColor=071a10" /></a>
+<a href="mailto:info@srmecotech.com"><img src="https://img.shields.io/badge/📧%20Email-info@srmecotech.com-0d4f2e?style=for-the-badge&labelColor=071a10" /></a>
+<a href="https://test.srmecotech.com/schedule.html"><img src="https://img.shields.io/badge/📅%20Schedule-Free%20Consultation-2ecc71?style=for-the-badge&labelColor=071a10" /></a>
 
-<br/>
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://in.linkedin.com)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://twitter.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com)
+<a href="https://in.linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://twitter.com"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white"/></a>
+<a href="https://www.facebook.com"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white"/></a>
+<a href="https://www.instagram.com"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=srmecotech&label=Profile+Views&color=2ecc71&style=flat-square" />
+<img src="https://img.shields.io/github/stars/srmecotech?style=flat-square&color=2ecc71&label=Stars" />
+<img src="https://img.shields.io/badge/India%20🇮🇳-New%20Delhi-2ecc71?style=flat-square" />
 
 </div>
 
 ---
 
+<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=srmecotech&show_icons=true&theme=dark&bg_color=071a10&title_color=2ecc71&icon_color=1a6b3c&text_color=a8f0c6&border_color=1a6b3c&hide_border=false" />
+
 ## 🌿 Who We Are
+
+**SRM ECO TECH** is your **strategic technology partner** — building scalable, secure, and innovative software solutions that drive environmental compliance and operational excellence.
 
 > *"Bridging the gap between environmental responsibility and technological advancement."*
 
-**SRM ECO TECH** is a forward-thinking technology company and sustainability consultancy headquartered in New Delhi, India. We are your **strategic technology partner** — building scalable, secure, and innovative software solutions that drive environmental compliance and operational excellence.
+**We are more than a consultancy.** We build **digital ecosystems** that streamline operations, improve decision-making, and enable future growth — while helping industries meet their sustainability obligations under Indian regulatory frameworks.
 
-Our mission is clear: **bridge the gap between complex environmental regulations and digital efficiency**, enabling businesses to thrive in a sustainable future.
+📍 **New Delhi, India** · Est. **2023**
 
-|  | Mission | Vision |
-|--|---------|--------|
-| 🎯 | Empower businesses to achieve environmental excellence through innovative technology and expert guidance | To be the global leader in integrated environmental solutions, driving the transition towards a circular economy |
+<br clear="right"/>
 
 ---
 
-## 🚀 What We Build — The **neXgen** Suite
-
-> Our flagship product ecosystem — AI-first, modular, and built for modern enterprises.
+## 🚀 The neXgen Product Suite
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                        neXgen  PRODUCT  ECOSYSTEM                           ║
-╠══════════════════════╦══════════════════════╦══════════════════════════════╣
-║  🚛 neXgen TMS       ║  🔄 neXgen           ║  🤖 neXgen AI Studio        ║
-║  Transport Mgmt      ║     ProcessFlow      ║  Build & deploy custom      ║
-║  System for          ║  Intelligent         ║  ML models seamlessly       ║
-║  optimized logistics ║  workflow automation ║                              ║
-╠══════════════════════╬══════════════════════╬══════════════════════════════╣
-║  📊 neXgen Analytics ║  🧾 neXgen Billing   ║  💬 neXgen Chatbot          ║
-║  Deep insights with  ║  Streamlined         ║  AI-driven customer         ║
-║  real-time data      ║  automated invoicing ║  engagement & support       ║
-╠══════════════════════╬══════════════════════╬══════════════════════════════╣
-║  🔗 neXgen           ║  🔐 neXgen IdP       ║  🎫 neXgen Helpdesk         ║
-║     Integration      ║  Identity Provider   ║  Scalable support           ║
-║  Connect disparate   ║  for secure access   ║  ticketing & resolution     ║
-║  systems with ease   ║  management          ║                              ║
-╠══════════════════════╩══════════════════════╩══════════════════════════════╣
-║              💳 neXgen AP — Accounts Payable Automation & Control           ║
-╚══════════════════════════════════════════════════════════════════════════════╝
-```
+<table>
+<tr>
+<td align="center" width="19%">
+<img src="https://img.shields.io/badge/🚛-neXgen%20TMS-2ecc71?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Transport Management<br/>& Logistics</sub>
+</td>
+<td align="center" width="19%">
+<img src="https://img.shields.io/badge/🔄-ProcessFlow-2ecc71?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Intelligent Workflow<br/>Automation</sub>
+</td>
+<td align="center" width="19%">
+<img src="https://img.shields.io/badge/🤖-AI%20Studio-2ecc71?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Build & Deploy<br/>Custom ML Models</sub>
+</td>
+<td align="center" width="19%">
+<img src="https://img.shields.io/badge/📊-Analytics-2ecc71?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Deep Insights &<br/>Real-Time Data</sub>
+</td>
+<td align="center" width="19%">
+<img src="https://img.shields.io/badge/🧾-Billing-2ecc71?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Automated Invoicing<br/>& Settlements</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://img.shields.io/badge/💬-Chatbot-1a6b3c?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>AI-Driven Customer<br/>Engagement</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/🔗-Integration-1a6b3c?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Connect Disparate<br/>Systems with Ease</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/🔐-IdP-1a6b3c?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Identity Provider &<br/>Secure Access</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/🎫-Helpdesk-1a6b3c?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Scalable Support<br/>& Ticketing</sub>
+</td>
+<td align="center">
+<img src="https://img.shields.io/badge/💳-AP-1a6b3c?style=for-the-badge&labelColor=071a10&color=0a3d24" /><br/>
+<sub>Accounts Payable<br/>Automation</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -77,80 +105,87 @@ Our mission is clear: **bridge the gap between complex environmental regulations
 
 <div align="center">
 
-| Service | Description | Stack |
-|:--------|:------------|:-----:|
-| 🛠️ **Custom Software Development** | Tailored enterprise applications for specific business needs | React · Java · Node.js |
-| 🤖 **AI & Machine Learning** | Predictive analytics, NLP, and computer vision solutions | Python · GenAI · LLMs |
-| 📊 **Data Science & Analytics** | Big data engineering, BI dashboards, statistical modeling | Kafka · Spark |
-| ⚙️ **IT Support & Maintenance** | 24/7 infrastructure monitoring and rapid response technical support | — |
-| 🏗️ **Domain Specific Software** | Niche solutions for Logistics, HR, and Accounting sectors | Java · Spring Boot |
-| 🧠 **AI Enablement** | Integrate GenAI, LLMs, and predictive analytics into workflows | LLM · RPA |
-| ☁️ **Cloud & DevOps** | Deploy, scale, and manage on Azure and AWS with CI/CD pipelines | Docker · Azure · AWS |
-| 🔗 **API & System Integration** | Connect ERP, CRM, and legacy systems with secure middleware | REST · Vault |
-| 🏛️ **Enterprise Upgradation** | Modernize legacy systems for secure, scalable cloud architectures | — |
-| 🗺️ **IT Consultancy** | Expert advisory on digital transformation and architecture audits | — |
+| | Service | Description | Tech |
+|:---:|:--------|:------------|:----:|
+| 🛠️ | **Custom Software Dev** | Enterprise-grade apps built to your exact process | `Java` `Spring Boot` `React` `Node.js` |
+| 🤖 | **AI & Machine Learning** | Predictive analytics, NLP, and computer vision | `Python` `TensorFlow` `GenAI` `LLMs` |
+| 📊 | **Data Science & Analytics** | Big data engineering, BI dashboards, statistical modeling | `Kafka` `Spark` `BI Tools` |
+| ☁️ | **Cloud & DevOps** | Azure/AWS deployment, containerization, CI/CD | `Docker` `Azure` `AWS` `Vault` |
+| 🔗 | **API & System Integration** | Connect ERP, CRM, and legacy systems seamlessly | `REST` `Middleware` |
+| 🧠 | **AI Enablement & RPA** | GenAI and robotic process automation integration | `LLMs` `RPA` |
+| ⚙️ | **IT Support & Maintenance** | 24/7 infrastructure monitoring & rapid response | — |
+| 🗺️ | **IT Consultancy** | Digital transformation & architecture advisory | — |
 
 </div>
 
-### 🏭 Industry Domains
+### 🏭 Domain Expertise
 
-```
-┌───────────────────────────┐  ┌───────────────────────────┐  ┌───────────────────────────┐
-│  🚚 LOGISTICS &           │  │  💰 ACCOUNTING            │  │  👥 HUMAN RESOURCES       │
-│     TELEMATICS            │  │                           │  │                           │
-│  Fleet management         │  │  Automated billing &      │  │  HCM for payroll,         │
-│  Route optimization       │  │  reconciliation           │  │  talent acquisition &     │
-│  Real-time mapping        │  │  Audit-ready reporting    │  │  performance tracking     │
-└───────────────────────────┘  └───────────────────────────┘  └───────────────────────────┘
-```
+<div align="center">
+
+[![Logistics](https://img.shields.io/badge/🚚%20Logistics%20%26%20Telematics-Fleet%20·%20Routes%20·%20Real--Time%20Maps-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com/it-services.html)
+[![Accounting](https://img.shields.io/badge/💰%20Accounting-Billing%20·%20Reconciliation%20·%20Audit%20Reports-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com/it-services.html)
+[![HR](https://img.shields.io/badge/👥%20Human%20Resources-Payroll%20·%20Talent%20·%20Performance-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com/it-services.html)
+
+</div>
 
 ---
 
 ## ♻️ EPR Compliance Services
 
-**Extended Producer Responsibility (EPR)** is a mandatory legal obligation for all **Producers, Importers, and Brand Owners (PIBOs)** in India under the **Plastic Waste Management Rules, 2016**. Non-compliance leads to heavy penalties and legal disruptions.
+<div align="center">
 
-SRM ECO TECH is your **dedicated EPR partner** — combining environmental expertise with digital transparency.
+> **Extended Producer Responsibility (EPR)** is a mandatory legal obligation for all **Producers, Importers & Brand Owners (PIBOs)** in India under the **Plastic Waste Management Rules, 2016**.
 
-### Our 4-Step Registration Process
+</div>
 
-```
-  ┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-  │      1       │     │      2       │     │      3       │     │      4       │
-  │ 📁 DOCUMENT  │────▶│  🖥️ PORTAL   │────▶│  🤝 LIAISON  │────▶│  🏆 CERTIFY  │
-  │              │     │    FILING    │     │              │     │              │
-  │ GST, sales,  │     │ CPCB portal  │     │ Coord. with  │     │ EPR Cert +   │
-  │ import data  │     │ application  │     │ regulators   │     │ credit map   │
-  └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
-```
+### 🔢 Our 4-Step Process
 
-### EPR Waste Categories Covered
+<div align="center">
 
-| Waste Type | Key Obligation | Our Support |
-|:----------:|:--------------:|:-----------:|
-| ♻️ **Plastic** | PWM Rules 2016 | Registration · Targets · Filing |
-| 🖥️ **E-Waste** | E-Waste Rules | Registration · Authorizations |
-| 🔋 **Battery** | Battery Waste Rules | Compliance Planning |
-| 🛞 **Tyre** | Tyre Waste Rules | Registration · Reporting |
+[![Step 1](https://img.shields.io/badge/①%20Documentation-GST%20·%20Sales%20·%20Import%20Data-0a3d24?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com/epr-registration.html)
+➡️
+[![Step 2](https://img.shields.io/badge/②%20Portal%20Filing-CPCB%20Portal%20Application-0a3d24?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com/epr-registration.html)
+➡️
+[![Step 3](https://img.shields.io/badge/③%20Liaison-Regulatory%20Coordination-1a6b3c?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com/epr-registration.html)
+➡️
+[![Step 4](https://img.shields.io/badge/④%20Certify-EPR%20Cert%20%2B%20Credit%20Mapping-2ecc71?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com/epr-registration.html)
 
-### EPR Credit Market Rates *(Plastic — per ton)*
+</div>
 
-| Plastic Category | Rate |
-|:----------------:|:----:|
-| PET | ₹2,350 / ton |
-| PP | ₹2,200 / ton |
-| HDPE | ₹2,100 / ton |
-| LDPE | ₹1,950 / ton |
-| Others | ₹1,800 / ton |
+### ♻️ Waste Categories Covered
 
-> 📌 *Live rates available via our [EPR Self-Help Tool](https://test.srmecotech.com) on the portal.*
+<div align="center">
 
-### EPR Service Highlights
+![Plastic](https://img.shields.io/badge/♻️%20Plastic-PWM%20Rules%202016-2ecc71?style=for-the-badge&labelColor=0a3d24)
+![E-Waste](https://img.shields.io/badge/🖥️%20E--Waste-Registration%20%26%20Auth-1a6b3c?style=for-the-badge&labelColor=0a3d24)
+![Battery](https://img.shields.io/badge/🔋%20Battery-Compliance%20Planning-0d4f2e?style=for-the-badge&labelColor=0a3d24)
+![Tyre](https://img.shields.io/badge/🛞%20Tyre-Registration%20%26%20Reporting-0a3d24?style=for-the-badge&labelColor=071a10)
 
-- 🎯 **Target Fulfillment** — Meet annual recycling targets through our **50+ certified recycler network**
-- 📋 **Annual & Quarterly Filing** — Automated reminders and expert CPCB portal handling
-- 🔍 **Audit Support** — Preparation and representation with **100% record accuracy**
-- 📊 **Digital Compliance Dashboard** — Real-time tracking of targets, fulfillment, and filings
+</div>
+
+### 📈 EPR Credit Market Rates *(Plastic — per ton)*
+
+<div align="center">
+
+| 🏷️ Category | 💰 Rate | 📊 Demand |
+|:-----------:|:-------:|:--------:|
+| **PET** | ₹ 2,350 / ton | `████████░░` High |
+| **PP** | ₹ 2,200 / ton | `███████░░░` High |
+| **HDPE** | ₹ 2,100 / ton | `██████░░░░` Medium |
+| **LDPE** | ₹ 1,950 / ton | `█████░░░░░` Medium |
+| **Others** | ₹ 1,800 / ton | `████░░░░░░` Moderate |
+
+> 📌 Live rates via our [EPR Self-Help Tool →](https://test.srmecotech.com)
+
+</div>
+
+### ✅ EPR Service Highlights
+
+| 🎯 | **Target Fulfillment** | Annual recycling targets via our **50+ certified recycler network** |
+|:--:|:----------------------|:--------------------------------------------------------------------|
+| 📋 | **Annual & Quarterly Filing** | Automated reminders + expert CPCB portal handling |
+| 🔍 | **Audit Support** | Preparation & representation with **100% record accuracy** |
+| 📊 | **Digital Compliance Dashboard** | Real-time target & fulfillment tracking |
 
 ---
 
@@ -170,7 +205,7 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
 
 **Cloud & DevOps**
 
@@ -183,7 +218,8 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/GenAI_%2F_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![GenAI](https://img.shields.io/badge/GenAI_/_LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RPA](https://img.shields.io/badge/RPA-00B5E2?style=for-the-badge&logo=uipath&logoColor=white)
 
 </div>
 
@@ -191,41 +227,71 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 
 ## 🏆 Featured Projects
 
-| Project | Domain | Description |
-|:-------:|:------:|:------------|
-| 🌿 **EcoTrack ERP** | Waste Management | Comprehensive ERP for tracking waste collection, segregation, and recycling with real-time analytics |
-| 🔗 **GreenChain AI** | Supply Chain | AI-powered logistics optimization that reduces carbon footprint through route intelligence |
-| 🤖 **ComplianceBot** | Automation | NLP-powered regulatory compliance checker that auto-scans documents and flags potential issues |
-
----
-
-## 🤝 Our Clients
-
-> Trusted by leading organizations across industries across India.
-
 <div align="center">
 
-`Axalta` &nbsp;·&nbsp; `CCI` &nbsp;·&nbsp; `KGN Enterprises` &nbsp;·&nbsp; `Kalpana Traders` &nbsp;·&nbsp; `Kar Parivartan`
-
-`Manoj Trading` &nbsp;·&nbsp; `SML` &nbsp;·&nbsp; `SPC` &nbsp;·&nbsp; `Soutrika Industries` &nbsp;·&nbsp; `Sumil` &nbsp;·&nbsp; `Vardhman` &nbsp;·&nbsp; `Wing IT`
+| 🌿 **EcoTrack ERP** | 🔗 **GreenChain AI** | 🤖 **ComplianceBot** |
+|:-------------------:|:--------------------:|:--------------------:|
+| Waste Management | Supply Chain | Automation |
+| ERP for tracking waste collection, segregation & recycling with real-time analytics | AI-powered logistics optimizer reducing carbon footprint through intelligent routing | NLP-powered compliance checker — auto-scans docs & flags regulatory issues |
 
 </div>
 
 ---
 
-## 💬 What Our Clients Say
+## 🤝 Our Clients
 
-> *"SRM ECO TECH has been instrumental in helping us navigate the complex EPR compliance landscape. Their expertise has not only ensured our compliance but also helped us implement more sustainable practices."*
->
-> — **Rajesh Sharma**, Sustainability Director, Horizon Technologies
+<div align="center">
 
-> *"The waste management solutions provided by SRM ECO TECH have significantly reduced our environmental footprint and operational costs."*
->
-> — **Priya Mehta**, Operations Manager, GreenLife Products
+*Trusted by leading organizations across India*
 
-> *"The custom IT solution developed by SRM ECO TECH has revolutionized how we track and report our sustainability metrics — saving us countless hours of manual work while improving compliance reporting."*
->
-> — **Vikram Patel**, CTO, EcoSmart Solutions
+<br/>
+
+[![Axalta](https://img.shields.io/badge/Axalta-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![CCI](https://img.shields.io/badge/CCI-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![KGN Enterprises](https://img.shields.io/badge/KGN%20Enterprises-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Kalpana Traders](https://img.shields.io/badge/Kalpana%20Traders-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Kar Parivartan](https://img.shields.io/badge/Kar%20Parivartan-2ecc71?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Manoj Trading](https://img.shields.io/badge/Manoj%20Trading-1a6b3c?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![SML](https://img.shields.io/badge/SML-1a6b3c?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![SPC](https://img.shields.io/badge/SPC-1a6b3c?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Soutrika Industries](https://img.shields.io/badge/Soutrika%20Industries-1a6b3c?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Sumil](https://img.shields.io/badge/Sumil-1a6b3c?style=flat-square&labelColor=0a3d24)](https://test.srmecotech.com)
+[![Vardhman](https://img.shields.io/badge/Vardhman-0a3d24?style=flat-square&labelColor=071a10&color=2ecc71)](https://test.srmecotech.com)
+[![Wing IT](https://img.shields.io/badge/Wing%20IT-0a3d24?style=flat-square&labelColor=071a10&color=2ecc71)](https://test.srmecotech.com)
+
+</div>
+
+---
+
+## 💬 Client Testimonials
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+> *"SRM ECO TECH has been instrumental in helping us navigate the complex EPR compliance landscape. Their expertise ensured our compliance and helped us implement more sustainable practices."*
+
+**— Rajesh Sharma**<br/>Sustainability Director, Horizon Technologies
+
+</td>
+<td width="50%" valign="top">
+
+> *"The custom IT solution revolutionized how we track sustainability metrics — saving us countless hours while improving compliance reporting."*
+
+**— Vikram Patel**<br/>CTO, EcoSmart Solutions
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+> *"The waste management solutions provided by SRM ECO TECH significantly reduced our environmental footprint and operational costs. Their team made the entire process seamless and effective."*
+
+**— Priya Mehta**, Operations Manager, GreenLife Products
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -233,32 +299,30 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 
 <div align="center">
 
-| ✅ | Advantage | Detail |
-|:--:|:----------|:-------|
+| | Advantage | What It Means |
+|:---:|:----------|:--------------|
 | 🎯 | **Tailor-Made Solutions** | Software built for your process — not generic templates |
-| 🏙️ | **Emerging Business Focus** | Affordable tech for tier 2 and tier 3 city industries |
-| ⚡ | **Latest Technologies** | Spring Boot, Angular, Kafka, Docker, GenAI, Vault |
-| 🌱 | **Sustainable Tech** | Energy-efficient code and green hosting solutions |
-| 🔐 | **Reliability & Security** | Enterprise-grade security with 99.9% uptime guarantee |
-| 🤝 | **Dedicated 24/7 Support** | Ongoing maintenance, upgrades, dedicated account managers |
-| 🧭 | **Regulatory Experts** | Deep expertise in PWM, E-Waste, Battery, and Tyre waste rules |
-| 🗺️ | **Pan-India Network** | Tie-ups with authorized recyclers across the country |
+| 🏙️ | **Emerging Business Focus** | Affordable tech for tier 2 & tier 3 city industries |
+| ⚡ | **Latest Technologies** | Spring Boot · Angular · Kafka · Docker · GenAI · Vault |
+| 🌱 | **Sustainable Tech** | Energy-efficient code & green hosting solutions |
+| 🔐 | **99.9% Uptime Guarantee** | Enterprise-grade security & reliability |
+| 🤝 | **Dedicated 24/7 Support** | Maintenance, upgrades, and dedicated account managers |
+| 🧭 | **Regulatory Experts** | Deep expertise in PWM, E-Waste, Battery & Tyre waste rules |
+| 🗺️ | **Pan-India Recycler Network** | 50+ authorized recyclers for physical EPR fulfillment |
 
 </div>
 
 ---
 
-## 👥 Our Core Values
+## 🌱 Our Core Values
 
-```
-  ┌────────────────────┐   ┌────────────────────┐   ┌────────────────────┐
-  │   💡 INNOVATION    │   │   🤝 INTEGRITY      │   │   🌍 IMPACT        │
-  │                    │   │                    │   │                    │
-  │ Constantly pushing │   │ Transparent and    │   │ Measurable,        │
-  │ boundaries for     │   │ ethical business   │   │ positive change    │
-  │ smarter solutions  │   │ practices always   │   │ for our planet     │
-  └────────────────────┘   └────────────────────┘   └────────────────────┘
-```
+<div align="center">
+
+| 💡 Innovation | 🤝 Integrity | 🌍 Impact |
+|:-------------:|:------------:|:---------:|
+| Constantly pushing boundaries to find smarter, more efficient ways to solve environmental challenges | Building trust through transparent, ethical business practices and honest communication | Driven by the desire to create measurable, positive change for our planet and communities |
+
+</div>
 
 ---
 
@@ -266,20 +330,17 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 
 <div align="center">
 
-| Channel | Details |
-|:-------:|:-------:|
-| 🌐 **Website** | [www.srmecotech.com](https://www.srmecotech.com) |
-| 🧪 **Dev Portal** | [test.srmecotech.com](https://test.srmecotech.com) |
-| 📧 **General** | [info@srmecotech.com](mailto:info@srmecotech.com) |
-| 📧 **Support** | [support@srmecotech.com](mailto:support@srmecotech.com) |
-| 📞 **Office** | +91 11 2345 6789 |
-| 📱 **Mobile** | +91-9874830490 |
-| 📍 **Address** | 123 Green Park Avenue, Sector 15, New Delhi – 110001, India |
+| 🌐 | [www.srmecotech.com](https://www.srmecotech.com) | 🧪 | [test.srmecotech.com](https://test.srmecotech.com) |
+|:--:|:------------------------------------------------:|:--:|:--------------------------------------------------:|
+| 📧 | [info@srmecotech.com](mailto:info@srmecotech.com) | 📧 | [support@srmecotech.com](mailto:support@srmecotech.com) |
+| 📞 | +91 11 2345 6789 | 📱 | +91-9874830490 |
+| 📍 | 123 Green Park Avenue, Sector 15, New Delhi – 110001, India | | |
 
 <br/>
 
-[![Schedule Free EPR Assessment](https://img.shields.io/badge/🌿_Schedule_Free_EPR_Liability_Assessment-2e9e5e?style=for-the-badge)](https://test.srmecotech.com/schedule.html)
-[![EPR Self Help Tool](https://img.shields.io/badge/♻️_EPR_Self--Help_Tool-1a6b3c?style=for-the-badge)](https://test.srmecotech.com)
+[![Free EPR Assessment](https://img.shields.io/badge/🌿_Schedule_Free_EPR_Liability_Assessment-2ecc71?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com/schedule.html)
+&nbsp;
+[![EPR Self Help Tool](https://img.shields.io/badge/♻️_EPR_Self--Help_Tool-1a6b3c?style=for-the-badge&labelColor=071a10)](https://test.srmecotech.com)
 
 </div>
 
@@ -287,7 +348,7 @@ SRM ECO TECH is your **dedicated EPR partner** — combining environmental exper
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d4f2e,40:1a6b3c,80:2e9e5e,100:0d4f2e&height=130&section=footer&animation=fadeIn&text=Sustainable%20solutions%20for%20a%20greener%20tomorrow&fontSize=16&fontColor=b7f5d1&fontAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:071a10,30:0a3d24,70:1a6b3c,100:2ecc71&height=140&section=footer&text=Sustainable%20solutions%20for%20a%20greener%20tomorrow&fontSize=18&fontColor=a8f0c6&fontAlignY=60&animation=fadeIn" />
 
 **© 2025 SRM ECO TECH PVT LTD · All Rights Reserved**
 
