@@ -161,23 +161,6 @@
 ![Battery](https://img.shields.io/badge/🔋%20Battery-Compliance%20Planning-0d4f2e?style=for-the-badge&labelColor=0a3d24)
 ![Tyre](https://img.shields.io/badge/🛞%20Tyre-Registration%20%26%20Reporting-0a3d24?style=for-the-badge&labelColor=071a10)
 
-</div>
-
-### 📈 EPR Credit Market Rates *(Plastic — per ton)*
-
-<div align="center">
-
-| 🏷️ Category | 💰 Rate | 📊 Demand |
-|:-----------:|:-------:|:--------:|
-| **PET** | ₹ 2,350 / ton | `████████░░` High |
-| **PP** | ₹ 2,200 / ton | `███████░░░` High |
-| **HDPE** | ₹ 2,100 / ton | `██████░░░░` Medium |
-| **LDPE** | ₹ 1,950 / ton | `█████░░░░░` Medium |
-| **Others** | ₹ 1,800 / ton | `████░░░░░░` Moderate |
-
-> 📌 Live rates via our [EPR Self-Help Tool →](https://test.srmecotech.com)
-
-</div>
 
 ### ✅ EPR Service Highlights
 
